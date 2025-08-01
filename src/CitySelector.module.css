@@ -1,0 +1,23 @@
+.container{
+    text-align: center;
+}
+.countryDropdown{
+    padding: 10px 20px;
+}
+.stateDropdown{
+    padding: 10px;
+    margin-left: 10px;
+}
+.cityDropdown{
+    padding: 10px;
+    margin-left: 10px;
+}
+.result{
+    font-size: large;
+}
+.city{
+    font-size: larger;
+}
+.change{
+    color: #958E89 !important;
+}
